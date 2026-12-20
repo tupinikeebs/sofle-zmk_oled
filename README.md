@@ -41,21 +41,35 @@ Atenção! Considere alterar direto pelo arquivo `[teclado].keymap` quando você
 
 ## Instalação
 
-Para flashear o firmware do teclado novo basta seguir os seguintes passos:
+> **Atenção à ordem:** grave sempre primeiro o lado master (geralmente o esquerdo) e só depois o periférico (direito).
 
-1. Conectar o cabo USB
+Para flashear o firmware do teclado novo basta seguir os seguintes passos, uma metade de cada vez:
+
+1. Conectar o cabo USB na metade esquerda (master)
 2. Dar dois cliques no botão de RST do teclado em menos de 1s
+
+![Onde fica o reset do Sofle e como clicar duas vezes](docs/instalacao/1-reset.svg)
+
+No Sofle, o reset fica na borda interna de cada metade, perto da controladora. Na direita é igual, só que espelhado.
 
 ![telegram-cloud-photo-size-1-5040021887542996513-y](https://github.com/user-attachments/assets/217fe770-6b37-4470-a5f0-d6640a593a94)
 
 Feito isso, uma pasta igual um pendrive irá aparecer com o nome de "Nicenano".
-Basta copiar o arquivo LEFT para o teclado esquerdo e copiar o arquivo RIGHT no teclado direito.
+
+![O teclado aparece como um pendrive chamado NICENANO](docs/instalacao/2-pendrive.svg)
+
+3. Copiar o arquivo `sofle_left` para a metade esquerda (master)
+4. Quando terminar, passar o cabo para a metade direita (periférica), dar dois cliques no reset dela e copiar o arquivo `sofle_right`
+
+![Primeiro o arquivo left na metade esquerda, depois o arquivo right na metade direita](docs/instalacao/3-ordem.svg)
 
 ![image](https://github.com/user-attachments/assets/fec189f3-8293-4407-89ad-9f4268b701dc)
 
 Nunca é preciso apagar nenhum arquivo dentro do Nicenano ( ou outra MCU ), sempre que atualizar só é necessário jogar um arquivo novo.
 
-| É comum que apareça um erro após após passar o novo firmware pra o teclado. Fiquem tranquilos não é um bug, é um feature do zmk : )
+| É comum que apareça um erro após passar o novo firmware pra o teclado. Fiquem tranquilos não é um bug, é um feature do zmk : )
+
+![O pendrive some sozinho quando a cópia termina](docs/instalacao/4-copia-terminou.svg)
 
 
 ### Configuração visual
